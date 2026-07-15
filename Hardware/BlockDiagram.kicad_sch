@@ -1,0 +1,312 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "83b716c4-bf31-436f-bdc4-0f83796607cd")
+	(paper "A4")
+	(lib_symbols)
+	(rectangle
+		(start 144.78 154.94)
+		(end 158.75 167.64)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 191bc2d0-9048-4c40-9933-d6133e285db7)
+	)
+	(rectangle
+		(start 142.24 100.33)
+		(end 175.26 139.7)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 21923f3e-1d08-4032-a88c-14ef5d81f997)
+	)
+	(rectangle
+		(start 210.82 110.49)
+		(end 261.62 133.35)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 397547f1-3bae-4389-bad4-1bb370043e63)
+	)
+	(rectangle
+		(start 78.74 127)
+		(end 90.17 137.16)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 4ff41845-2151-4981-a162-1d2a1fc140b8)
+	)
+	(rectangle
+		(start 142.24 41.91)
+		(end 184.15 67.31)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid 9b7466ee-6d13-4f4f-a3a0-f3b00ef37486)
+	)
+	(rectangle
+		(start 53.34 41.91)
+		(end 91.44 60.96)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid b768dc33-e262-4223-ae7c-6cfcc5d4dec9)
+	)
+	(rectangle
+		(start 80.01 104.14)
+		(end 92.71 114.3)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid f4b8ea66-610d-488c-86da-68657b4f0802)
+	)
+	(text "USB-C"
+		(exclude_from_sim no)
+		(at 71.882 52.578 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "0883a1b1-0abb-4bc7-8a18-cc6c61a9a786")
+	)
+	(text "LDO"
+		(exclude_from_sim no)
+		(at 161.036 53.594 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "0d69fcab-c181-4200-bb30-1410b01e5b75")
+	)
+	(text "EN\n"
+		(exclude_from_sim no)
+		(at 134.112 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "337287aa-16b2-42d9-997b-ea4643449fc0")
+	)
+	(text "BOOT BTN\n"
+		(exclude_from_sim no)
+		(at 85.852 101.346 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "3b188332-b3e7-4560-a06c-2293e2167421")
+	)
+	(text "RST BTN"
+		(exclude_from_sim no)
+		(at 83.566 143.51 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "5b225f25-f9eb-4afd-bd5f-9ad523662a86")
+	)
+	(text "GPIO8\n"
+		(exclude_from_sim no)
+		(at 126.492 107.95 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "92bb3e85-fb8b-4f13-ba51-97a17129c514")
+	)
+	(text "Protection Circuitry | 5V"
+		(exclude_from_sim no)
+		(at 118.364 49.022 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "a3194d55-969d-4932-bb74-8a6037ac2a85")
+	)
+	(text "3.3V\n\n"
+		(exclude_from_sim no)
+		(at 206.502 53.848 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c03b084b-4513-40eb-ba97-53b8f24fb92f")
+	)
+	(text "GPIOs/JTAG/UART"
+		(exclude_from_sim no)
+		(at 191.262 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "c5f2ac0e-c262-4357-98ae-529d4ed4fb62")
+	)
+	(text "Pin Headers"
+		(exclude_from_sim no)
+		(at 234.95 122.936 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "d5ed76d9-8a4e-49e8-9ee4-d8b922210e35")
+	)
+	(text "ESP32-C3"
+		(exclude_from_sim no)
+		(at 159.258 119.634 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "dfe14c50-7b7a-4761-adc3-4733a2d47a7a")
+	)
+	(text "Crystal"
+		(exclude_from_sim no)
+		(at 171.958 162.56 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "fef89df0-3aaa-41ae-ac24-aeb7b47bc52b")
+	)
+	(polyline
+		(pts
+			(xy 152.4 139.7) (xy 152.4 154.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "36320239-20e8-455f-af38-34b86851bed0")
+	)
+	(polyline
+		(pts
+			(xy 142.24 52.07) (xy 142.24 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "439c4a53-46a4-4291-99e0-b5f595ee90b7")
+	)
+	(polyline
+		(pts
+			(xy 175.26 121.92) (xy 210.82 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59197a49-7c21-455e-9ab2-26277c1e3fbd")
+	)
+	(polyline
+		(pts
+			(xy 92.71 109.22) (xy 142.24 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "623613b7-c254-40b9-bb41-d1fcdc5be64a")
+	)
+	(polyline
+		(pts
+			(xy 184.15 54.61) (xy 210.82 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98a8ba7b-1ca0-4b3e-8642-aa09e3aa125a")
+	)
+	(polyline
+		(pts
+			(xy 210.82 78.74) (xy 160.02 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9aa84f8a-11de-4ceb-9498-9d27b71b973d")
+	)
+	(polyline
+		(pts
+			(xy 90.17 130.81) (xy 142.24 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a704d860-7330-4e24-a456-43bd30b96b08")
+	)
+	(polyline
+		(pts
+			(xy 210.82 54.61) (xy 210.82 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5b888aa-7909-4238-87ff-8a23689ab7d6")
+	)
+	(polyline
+		(pts
+			(xy 160.02 78.74) (xy 160.02 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "def4be15-6f11-4a71-90b3-5b4a55aaf0be")
+	)
+	(polyline
+		(pts
+			(xy 91.44 52.07) (xy 142.24 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5dee7a4-838f-45a8-8ada-6dd46bd1a715")
+	)
+)

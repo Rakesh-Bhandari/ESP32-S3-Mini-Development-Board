@@ -1,0 +1,14 @@
+### Footprint positions - created on 2026-07-05T23:02:01+0530 ###
+### Printed by KiCad version 9.0.9-9.0.9~ubuntu24.04.1
+## Unit = mm, Angle = deg.
+## Side : bottom
+# Ref     Val             Package                               PosX       PosY       Rot  Side
+C5        4u7             C_0805_2012Metric                 129.5615   -90.4376  -90.0000  bottom
+C6        100n            C_0402_1005Metric                 127.8013   -89.9699  -90.0000  bottom
+C7        TBD             C_0201_0603Metric                 141.5300   -89.8600  -90.0000  bottom
+C8        TBD             C_0201_0603Metric                 141.5500   -91.7200   90.0000  bottom
+J2        Conn_01x08_Pin  PinHeader_1x08_P2.54mm_Vertical   124.1115   -90.7165  180.0000  bottom
+J3        Conn_01x08_Pin  PinHeader_1x08_P2.54mm_Vertical   148.7554   -90.7420  180.0000  bottom
+R4        TBD             R_0201_0603Metric                 142.8500   -90.8000  -90.0000  bottom
+Y1        Crystal         Crystal_SMD_3215-2Pin_3.2x1.5mm   139.3500   -90.7900   90.0000  bottom
+## End
