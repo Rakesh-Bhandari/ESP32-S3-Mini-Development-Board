@@ -14,15 +14,15 @@ A compact, USB Type-C powered **ESP32-S3 Mini Development Board** designed in **
 
 ### PCB Bottom View
 
-![PCB Bottom](Images/ESP32_s3-TestBoard_BOTTOM.png)
+![PCB Bottom](Images/ESP32-s3-TestBoard_BOTTOM.png)
 
 ### 3D Front View
 
-![3D Front](Images/ESP32_s3-TestBoard.png)
+![3D Front](Images/ESP32-s3-TestBoard.png)
 
 ### Schematic
 
-![Schematic](Images/ESP32_s3-TestBoard_Schematic_2.png)
+![Schematic](Images/ESP32-s3-TestBoard_Schematic_2.png)
 
 ---
 
