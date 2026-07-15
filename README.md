@@ -106,14 +106,14 @@ The design is divided into independent functional blocks:
 
 ```
 ESP32-S3-Mini/
-├── Hardware
+├── Hardware/
 │  ├── BlockDiagram.kicad_sch
 │  ├── ESP32-s3-TestBoard.kicad_pcb
 │  ├── ESP32-s3-TestBoard.kicad_pro
 │  ├── ESP32-s3-TestBoard.kicad_sch
 │  ├── ESP32C3Mini.kicad_sch
 │  └── fp-info-cache
-├── Images
+├── Images/
 │  ├── ESP32-s3-TestBoard.png
 │  ├── ESP32-s3-TestBoard_BOTTOM.png
 │  ├── ESP32-s3-TestBoard_Schematic_1.png
@@ -126,14 +126,14 @@ ESP32-S3-Mini/
 │  ├── ESP32_Layout_FrontLayer_1.png
 │  ├── ESP32_Layout_Layer_2.png
 │  └── ESP32_Layout_Layer_3.png
-└── Manufacturing
+└── Manufacturing/
    ├── BOM.csv
-   ├── Drills
+   ├── Drills/
    │  ├── ESP32-s3-TestBoard-NPTH.drl
    │  └── ESP32-s3-TestBoard-PTH.drl
    ├── ESP32-s3-TestBoard-bottom.pos
    ├── ESP32-s3-TestBoard-top.pos
-   └── Geebers
+   └── Geebers/
       ├── ESP32-s3-TestBoard-B_Cu.gbr
       ├── ESP32-s3-TestBoard-B_Mask.gbr
       ├── ESP32-s3-TestBoard-B_Paste.gbr
